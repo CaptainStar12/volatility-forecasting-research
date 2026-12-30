@@ -1,4 +1,3 @@
-# volatility-forecasting-research
 # Volatility Forecasting and Signal Testing on ETFs
 
 Out-of-sample research on daily ETF data (1993–2026). The main finding: **volatility is forecastable, and sizing positions by forecast volatility cut maximum drawdown by roughly 50–60% on four of five ETFs.** Eight candidate return-prediction signals were pre-registered and tested; none passed.
